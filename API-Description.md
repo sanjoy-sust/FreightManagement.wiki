@@ -1,6 +1,32 @@
-# Find All Path API Doc:
+### Add Place API Doc:
+HttpMethod : **POST**
+URL        : [localhost:8080/place](localhost:8080/place)
+` {`  
+  `"name":"Comilla",` //Mandatory/String  
+  `"code":"CML",`  //Mandatory/Double
+  `"latitude":23.46232,` //Mandatory/Double  
+  `"longitude":91.188435` //Mandatory/Double 
+
+ `}`  
+
+
+### Add Path API Doc:
+HttpMethod : **POST**
+URL        : [localhost:8080/path](localhost:8080/path)
+` {`  
+    `"from":"Comilla",`  //Mandatory/String
+    `"to":"Mohakhali",`  //Mandatory/String
+    `"cost":65,`  //Mandatory/Number  
+    `"containerSize":40,`  //Mandatory/Number  
+    `"routeType":"Road",` //Mandatory/String   
+    `"duration":1`  //Mandatory/Number  
+ `}`  
+
+###  Find All Path API Doc:
 
 **Request**
+HttpMethod : POST
+URL : [localhost:8080/path/find-all-path](localhost:8080/path/find-all-path)
 
 _**Param Name        |Type        |Codition**_
 -----------------------------------------
@@ -121,3 +147,4 @@ Response will be like this:
         `}`
     `]`
 `}`
+
