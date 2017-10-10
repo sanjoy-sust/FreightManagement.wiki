@@ -8,6 +8,7 @@ _**This is a project to find all paths and cost between two locations.**_
 * Spring data jpa
 * Google map api
 * Mysql database
+* Tomcat Web Server!
 
 To run this project you have to follow below steps:
 
