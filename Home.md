@@ -23,12 +23,12 @@ To run this project you have to follow below steps:
     d) Thats fine for database setup
     
 6. Configure project : 
-    a) Change database properties in "_**FreightManagement/src/main/resources/application.properties**_". 
+    *  Change database properties in "_**FreightManagement/src/main/resources/application.properties**_". 
     change following data.
 `    spring.datasource.url=jdbc:mysql://localhost:3306/freight_management `
     `spring.datasource.username=root`
     `spring.datasource.password=admin`
-    b) Change on logback file "_**FreightManagement/src/main/resources/application.properties**_"
+    * Change on logback file "_**FreightManagement/src/main/resources/application.properties**_"
      Change ` <property name="DEV_HOME" value="c:/logs" />` value to your favourate location. Unix user must need to change log location.
     c) Project setup almost done.
      
