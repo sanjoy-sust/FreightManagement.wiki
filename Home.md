@@ -17,10 +17,10 @@ To run this project you have to follow below steps:
 4. Download or clone this project.
 
 5. Configure Database :
-    a) Connect to your mysql server with your credential. Mine is username: root,Password : admin
-    b) Run DDL from "_**FreightManagement/server-config/database/freight_management_ddl.sql**_"
-    c) Run DML from "**_FreightManagement/server-config/database/freight_management_ddl.sql_**"
-    d) Thats fine for database setup
+*      Connect to your mysql server with your credential. Mine is username: root,Password : admin
+*      Run DDL from "_**FreightManagement/server-config/database/freight_management_ddl.sql**_"
+*      Run DML from "**_FreightManagement/server-config/database/freight_management_ddl.sql_**"
+*      Thats fine for database setup
     
 6. Configure project : 
     *  Change database properties in "_**FreightManagement/src/main/resources/application.properties**_". 
@@ -30,7 +30,7 @@ To run this project you have to follow below steps:
     `spring.datasource.password=admin`
     * Change on logback file "_**FreightManagement/src/main/resources/application.properties**_"
      Change ` <property name="DEV_HOME" value="c:/logs" />` value to your favourate location. Unix user must need to change log location.
-    c) Project setup almost done.
+    *  Project setup almost done.
      
  7. Open command promt. Goto project directory. 
  8. Run following command "**gradle clean build -x test**". Because test code not yet ready.
