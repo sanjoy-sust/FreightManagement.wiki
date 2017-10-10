@@ -1,7 +1,7 @@
-### #Freight Management
-# # Sample Spring boot project.
+##Freight Management
+### Sample Spring boot project.
 
-# This is a project to find all paths and cost between two locations.
+_**This is a project to find all paths and cost between two locations.**_
 
 **Used Technology :** 
 * Spring Boot-1.5.7
@@ -18,23 +18,23 @@ To run this project you have to follow below steps:
 
 5. Configure Database :
     a) Connect to your mysql server with your credential. Mine is username: root,Password : admin
-    b) Run DDL from "FreightManagement/server-config/database/freight_management_ddl.sql"
-    c) Run DML from "FreightManagement/server-config/database/freight_management_ddl.sql"
+    b) Run DDL from "_**FreightManagement/server-config/database/freight_management_ddl.sql**_"
+    c) Run DML from "**_FreightManagement/server-config/database/freight_management_ddl.sql_**"
     d) Thats fine for database setup
     
 6. Configure project : 
-    a) Change database properties in "FreightManagement/src/main/resources/application.properties". 
+    a) Change database properties in "_**FreightManagement/src/main/resources/application.properties**_". 
     change following data.
-    spring.datasource.url=jdbc:mysql://localhost:3306/freight_management 
-    spring.datasource.username=root
-    spring.datasource.password=admin
-    b) Change on logback file "FreightManagement/src/main/resources/application.properties"
-     Change  <property name="DEV_HOME" value="c:/logs" /> value to your favourate location. Unix user must need to change log location.
+`    spring.datasource.url=jdbc:mysql://localhost:3306/freight_management `
+    `spring.datasource.username=root`
+    `spring.datasource.password=admin`
+    b) Change on logback file "_**FreightManagement/src/main/resources/application.properties**_"
+     Change ` <property name="DEV_HOME" value="c:/logs" />` value to your favourate location. Unix user must need to change log location.
     c) Project setup almost done.
      
  7. Open command promt. Goto project directory. 
- 8. Run following command "gradle clean build -x test"
- 9. If clean build success then run "gradle bootrun".
+ 8. Run following command "**gradle clean build -x test**". Because test code not yet ready.
+ 9. If clean build success then run "`gradle bootrun`".
  10. I think thats all to setup project.
     
 
