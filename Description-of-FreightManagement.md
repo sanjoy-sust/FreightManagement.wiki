@@ -12,6 +12,12 @@
 * Used Spring Boot for simplicity for project configuration related issue. 
 * I created two tables. One is _**place **_for locations and another is _**path **_for paths and its cost and distance.
 * I can separate container info on separate table. But I for this simple project I thinks that's ok.
-* I tried to use hibernate-spatial to get nearest locations. But Circle with predefined radius don't give exact result.Then skip it and use mysql query.
+* I tried to use hibernate-spatial to get nearest locations. But Circle with predefined radius don't give exact result. I have inserted POINT type data with latitude and longitude and then try to find nearest location within this circle but not giving accurate result.Then skip it and use mysql query.
 * CRUD operation for Place and Path not completed yet. Just Add operation working.
-* 
+* I used Recursive algorithm to find all possible paths from source to destination.
+* I used google map to find latitude and longitude of unknown destination for nearest locations.
+* I Used Jpa Repository for DB operations.
+* I make this project multilayered.
+* I can separate request resource from service layer by introducing dto. I will do it within some days.
+* Its not recommended to work with DB entity in service layer there also need a dto layer between service and dao layer.
+* I used jpa repository directly from service layer but it is not recommended. there will be a DAO class to access db entity.
