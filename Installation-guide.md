@@ -1,4 +1,4 @@
-##Freight Management
+
 ### Sample Spring boot project.
 
 _**This is a project to find all paths and cost between two locations.**_
