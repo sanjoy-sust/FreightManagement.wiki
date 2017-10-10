@@ -17,10 +17,10 @@ To run this project you have to follow below steps:
 4. Download or clone this project.
 
 5. Configure Database :
-       * Connect to your mysql server with your credential. Mine is username: root,Password : admin
-       * Run DDL from "_**FreightManagement/server-config/database/freight_management_ddl.sql**_"
-       * Run DML from "**_FreightManagement/server-config/database/freight_management_ddl.sql_**"
-       * Thats fine for database setup
+       + Connect to your mysql server with your credential. Mine is username: root,Password : admin
+       + Run DDL from "_**FreightManagement/server-config/database/freight_management_ddl.sql**_"
+       + Run DML from "**_FreightManagement/server-config/database/freight_management_ddl.sql_**"
+       + Thats fine for database setup
     
 6. Configure project : 
     *  Change database properties in "_**FreightManagement/src/main/resources/application.properties**_". 
