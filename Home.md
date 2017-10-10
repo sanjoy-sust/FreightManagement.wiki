@@ -35,8 +35,8 @@ To run this project you have to follow below steps:
      
  7. Open command promt. Goto project directory. 
  8. Run following command "**gradle clean build -x test**". Because test code not yet ready.
- 9. If clean build success then run "`gradle bootrun`".
- 10. I think thats all to setup project.
+ 9. If clean build success then run "`gradle bootrun`". This command run application on tomcat web server.
+ 10. I think that's all to setup project.
     
 
 
