@@ -21,3 +21,4 @@
 * I can separate request resource from service layer by introducing dto. I will do it within some days.
 * Its not recommended to work with DB entity in service layer there also need a dto layer between service and dao layer.
 * I used jpa repository directly from service layer but it is not recommended. there will be a DAO class to access db entity.
+* I have returned only plain id without json format when creating place and path. It will be JSON format.
