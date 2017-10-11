@@ -1,6 +1,7 @@
 ### Add Place API Doc:
 
-URL        :[POST] [localhost:8080/place](localhost:8080/place)
+Path        :[POST] [localhost:8080/place](localhost:8080/place)  
+Request:
 ` {`  
   `"name":"Comilla",` //Mandatory/String  
   `"code":"CML",`  //Mandatory/Double  
@@ -11,8 +12,8 @@ URL        :[POST] [localhost:8080/place](localhost:8080/place)
 
 
 ### Add Path API Doc:
-HttpMethod : **POST**
-URL        : [localhost:8080/path](localhost:8080/path)
+Path: [POST] [localhost:8080/path](localhost:8080/path)
+Request:
 ` {`  
     `"from":"Comilla",`  //Mandatory/String  
     `"to":"Mohakhali",`  //Mandatory/String  
@@ -25,9 +26,9 @@ URL        : [localhost:8080/path](localhost:8080/path)
 ###  Find All Path API Doc:
 
 **Request**
-HttpMethod : POST
-URL : [localhost:8080/path/find-all-path](localhost:8080/path/find-all-path)
+Path: [POST] [localhost:8080/path/find-all-path](localhost:8080/path/find-all-path)
 
+Fields: 
 _**Param Name        |Type        |Codition**_  
 -----------------------------------------
 source            |String      |Mandatory  
