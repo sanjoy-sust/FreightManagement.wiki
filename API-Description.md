@@ -29,7 +29,7 @@ Request:
 Path: [POST] [localhost:8080/path/find-all-path](localhost:8080/path/find-all-path)
 
 Fields: 
-_**Param Name        |Type        |Codition**_  
+_**Param Name        |Type        |Condition**_  
 -----------------------------------------
 source            |String      |Mandatory  
 
