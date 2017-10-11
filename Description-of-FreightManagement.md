@@ -8,7 +8,7 @@
 * If users defined destination not available on company's predefined locations then need to find nearest location to transfer goods. This project search 50KM distance to find predefined location. But if this location also not reachable then goods can not be transferable. 
 * If nearest location available but not reachable find next location and proceed if more nearest location available.(_This not implemented. Will implement in future_)
 
-**Technical Description:**
+**Technical Description And Improvement Items:**
 * Used Spring Boot for simplicity for project configuration related issue. 
 * I created two tables. One is _**place **_for locations and another is _**path **_for paths and its cost and distance.
 * I can separate container info on separate table. But I for this simple project I thinks that's ok.
