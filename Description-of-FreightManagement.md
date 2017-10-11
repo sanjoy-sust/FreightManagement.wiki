@@ -1,4 +1,4 @@
-**This is a simple spring boot application. This Projects have some aims which are described below.**
+**This is a simple spring boot application. This Projects have some targets which are described below.**
 
 * Projects have some location from where one can deliver his goods to another location. My AIM is to find all possible paths to transfer goods. 
 * Goods can transfer from one place to another place via Road,Ocean,Air.
