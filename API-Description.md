@@ -1,6 +1,6 @@
 ### Add Place API Doc:
-HttpMethod : **POST**
-URL        : [localhost:8080/place](localhost:8080/place)
+
+URL        :[POST] [localhost:8080/place](localhost:8080/place)
 ` {`  
   `"name":"Comilla",` //Mandatory/String  
   `"code":"CML",`  //Mandatory/Double  
