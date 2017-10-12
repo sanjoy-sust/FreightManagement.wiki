@@ -1,6 +1,6 @@
 Happy path test samples:
 
-**Create Place:**
+1. **Create Place:**
 * Request:
 ````json
  {
@@ -11,5 +11,5 @@ Happy path test samples:
 
 }
 ````
-* Response
+* Response  
 50
